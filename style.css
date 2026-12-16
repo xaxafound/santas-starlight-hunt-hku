@@ -6,7 +6,8 @@ main{width:min(100vw,177.77vh);aspect-ratio:16/9;container-type:inline-size;back
 #menu:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#fffb 1px,transparent 2px),radial-gradient(#fff9 1px,transparent 1.8px);background-size:9cqw 11cqw,13cqw 17cqw;animation:snow 15s linear infinite}
 @keyframes snow{to{background-position:0 33cqw,0 34cqw}}
 article{position:relative;width:43cqw;background:#201637f5;border:.24cqw solid #f7bc69;padding:2.4cqw;text-align:center;box-shadow:0 0 0 .4cqw #271331,0 .8cqw #100d22}
-.home article{background:none;border:0;box-shadow:none;width:35cqw;padding:0}
+.home .crest{position:absolute;top:1.35cqw;left:1.6cqw;height:6.5cqw;filter:drop-shadow(0 .2cqw .3cqw #10071e)}
+.home article{position:static;background:none;border:0;box-shadow:none;width:35cqw;padding:0}
 .home{background-position:center,20cqw center!important;background-size:auto,100% 75cqw!important}
 .santa{position:absolute;bottom:3%;right:13%;height:38%;image-rendering:pixelated;filter:drop-shadow(.4cqw .5cqw #210e3388)}
 .home .santa{right:19%;height:34%}
@@ -42,3 +43,4 @@ ul{padding-left:1.4em;text-align:left}li{margin-bottom:.48em}li::marker{color:#f
 .home{background-position:center,29cqw center!important;background-size:auto,80% 60cqw!important}
 .home .santa{right:20%;height:29%;bottom:2%}
 .home:after{content:'';position:absolute;pointer-events:none;inset:0;background:url(art/lion.png) 67% 25%,url(art/griffin.png) 74% 36%,url(art/unicorn.png) 61% 44%,url(art/loong.png) 69% 53%,url(art/phoenix.png) 80% 59%,url(art/qilin.png) 56% 64%,url(art/tiger.png) 62% 78%,url(art/centaur.png) 85% 76%;background-size:auto 4cqw;background-repeat:no-repeat;filter:drop-shadow(0 0 .45cqw #ffda75)}
+#menu:before{pointer-events:none}.home article>*:not(.crest){position:relative}

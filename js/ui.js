@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),menu=$('#menu'),play=$('#play'),cover=$('#cover')
 const intro=$('#tips').innerHTML=`<p>With Christmas just around the corner, we wanted to create a fun little game with a touch of HKU spirit. Inspired by the eight Houses of HKU Business School, we've turned their mascots into Christmas ornaments. Wishing you all a magical Christmas!</p>
-<ul><li>Click or press Space to launch the candy cane hook.</li><li>House ornaments are worth 100 points.</li><li>Other Christmas decorations are worth 20 points and take longer to collect.</li><li>Clear all items to reach the next level.</li><li>Collect as many points as possible in 90 seconds.</li><li>Press P to pause or resume the game.</li></ul>`
+<ul><li>Click or press Space to launch the candy cane hook.</li><li>House ornaments are worth 100 points.</li><li>Other Christmas decorations are worth 20 points and take longer to collect.</li><li>Clear all items to reach the next level.</li><li>Collect as many points as possible in 120 seconds.</li><li>Press P to pause or resume the game.</li></ul>`
 const btn=(title,action)=>'<button data-act="'+action+'">'+title+'</button>'
 const pic=n=>'<img class="santa" alt="" src="art/'+(n===2?'santa_wave':'santa_gesture'+n)+'.png">'
 function panel(html,n=1,cls=''){
@@ -9,7 +9,7 @@ function panel(html,n=1,cls=''){
 }
 function home(){
  g=null
- panel(`<h1>Santa's<br><strong>Starlight<br>Hunt</strong></h1>
+ panel(`<img class="crest" src="art/hku.png" alt="The University of Hong Kong"><h1>Santa's<br><strong>Starlight<br>Hunt</strong></h1>
  <p>Christmas is coming!<br>The magic tree is lighting up star by star.<br>Snow is falling, the night is glowing,<br>and Santa needs a little helper.</p>
  ${btn('Start Game','name')}<div class="pair">${btn('How to Play','help')+btn('Leaderboard','board')}</div>`,1,'home')
 }
