@@ -10,7 +10,7 @@ function tone(...notes){
  if(!sound||!ac)return
  notes.forEach((hz,i)=>{
   const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+i*.085
-  o.type='square';o.frequency.value=hz;v.gain.setValueAtTime(.026,t);v.gain.exponentialRampToValueAtTime(.0001,t+.12)
+  o.type='square';o.frequency.value=hz;v.gain.setValueAtTime(.037,t);v.gain.exponentialRampToValueAtTime(.000142,t+.12)
   o.connect(v).connect(ac.destination);o.start(t);o.stop(t+.13)
  })
 }
