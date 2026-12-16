@@ -1,7 +1,7 @@
 const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d')
 canvas.width=C.width;canvas.height=C.height;ctx.imageSmoothingEnabled=false
 async function loadArt(){
- await Promise.all([...houses,...decos,'tree','pocket','santa_gesture2','candy_cane'].map(async id=>{
+ await Promise.all([...houses,...decos,'tree','pocket','santa_wave','candy_cane'].map(async id=>{
   const im=art[id]=new Image()
   im.src='art/'+id+(id==='tree'?'.webp':'.png')
   await im.decode()
@@ -31,7 +31,7 @@ function draw(){
   ctx.shadowColor='#ffe884';ctx.shadowBlur=7
   sprite(o.id,o.x,o.y,o.s);ctx.shadowBlur=0
  }
- sprite('santa_gesture2',514,482,114)
+ sprite('santa_wave',514,482,114)
  sprite('pocket',407,498,83+Math.max(0,g.pop-.45)*30)
  ctx.save();ctx.translate(C.x,C.y);ctx.rotate(g.angle*rad)
  const cane=art.candy_cane
@@ -49,3 +49,4 @@ function draw(){
  if(g.state==='ready'||g.go>0)label(g.state==='ready'?String(Math.max(1,Math.ceil(C.ready-g.phase))):'GO!',480,280,56)
  hud()
 }
+

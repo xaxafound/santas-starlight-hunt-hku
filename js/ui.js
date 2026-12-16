@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s),menu=$('#menu'),play=$('#play'),cover=$('#c
 const intro=$('#tips').innerHTML=`<p>With Christmas just around the corner, we wanted to create a fun little game with a touch of HKU spirit. Inspired by the eight Houses of HKU Business School, we've turned their mascots into Christmas ornaments. Wishing you all a magical Christmas!</p>
 <ul><li>Click or press Space to launch the candy cane hook.</li><li>House ornaments are worth 100 points.</li><li>Other Christmas decorations are worth 20 points and take longer to collect.</li><li>Clear all items to reach the next level.</li><li>Collect as many points as possible in 90 seconds.</li><li>Press P to pause or resume the game.</li></ul>`
 const btn=(title,action)=>'<button data-act="'+action+'">'+title+'</button>'
-const pic=n=>'<img class="santa" alt="" src="art/santa_gesture'+n+'.png">'
+const pic=n=>'<img class="santa" alt="" src="art/'+(n===2?'santa_wave':'santa_gesture'+n)+'.png">'
 function panel(html,n=1,cls=''){
  play.hidden=true;menu.hidden=false;menu.className=cls
  menu.innerHTML='<article>'+html+'</article>'+pic(n)
@@ -77,3 +77,4 @@ function autoPause(){if(g&&g.state!=='over'){g.paused=true;screenGame()}}
 window.onblur=autoPause;document.onvisibilitychange=()=>{if(document.hidden)autoPause()}
 menu.textContent='Loading…'
 loadArt().then(()=>{home();requestAnimationFrame(frame)}).catch(()=>menu.textContent='Unable to load artwork. Please reload.')
+
